@@ -1,0 +1,29 @@
+{
+  "model": "river compose.Pipeline: one-hot plan_type + forest.ARFClassifier",
+  "river_version": "0.27.0",
+  "python_version": "3.12.12",
+  "seed": 42,
+  "features": {
+    "numeric": [
+      "tenure_months",
+      "monthly_spend",
+      "support_tickets",
+      "retention_calls_last_30d"
+    ],
+    "categorical": [
+      "plan_type"
+    ]
+  },
+  "label": "churn_label",
+  "classes": [
+    "churned",
+    "retained"
+  ],
+  "positive_label": "churned",
+  "trained_on": {
+    "file": "data/history.jsonl",
+    "sha256": "e155798395b33aa4d56385ba719733eca8d0e3a5093b2f6f5d15700831f3f74f",
+    "events": 5000
+  },
+  "offline_accuracy": 0.9292
+}
